@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MinMauiProjekt", "MinMauiProjekt\MinMauiProjekt.csproj", "{A07203BF-F2DC-48D7-8F63-F4213DF88DE5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Opgave11.2", "Opgave11.2\Opgave11.2.csproj", "{8DA16BB8-CD04-4197-9FBB-3331F63636DA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MauiAppDockLayout", "MauiAppDockLayout\MauiAppDockLayout.csproj", "{46CFDF4A-E2BC-43E2-983F-26DEAEBDED00}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Opgave11.7_TopMenu", "Opgave11.7_TopMenu\Opgave11.7_TopMenu.csproj", "{E61C21CA-0F4C-4AF2-A162-CABBFE4ECD11}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Opgave11.8_StackLayout_Button", "Opgave11.8_StackLayout_Button\Opgave11.8_StackLayout_Button.csproj", "{9ED5B573-B39B-4C93-8523-E4F08B67EB02}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Opgave11.9_Picker_Listview_Selectors", "Opgave11.9_Picker_Listview_Selectors\Opgave11.9_Picker_Listview_Selectors.csproj", "{04D55E8D-E364-44B8-B010-C07968D70F24}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A07203BF-F2DC-48D7-8F63-F4213DF88DE5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A07203BF-F2DC-48D7-8F63-F4213DF88DE5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A07203BF-F2DC-48D7-8F63-F4213DF88DE5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A07203BF-F2DC-48D7-8F63-F4213DF88DE5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8DA16BB8-CD04-4197-9FBB-3331F63636DA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8DA16BB8-CD04-4197-9FBB-3331F63636DA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8DA16BB8-CD04-4197-9FBB-3331F63636DA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8DA16BB8-CD04-4197-9FBB-3331F63636DA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{46CFDF4A-E2BC-43E2-983F-26DEAEBDED00}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{46CFDF4A-E2BC-43E2-983F-26DEAEBDED00}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{46CFDF4A-E2BC-43E2-983F-26DEAEBDED00}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{46CFDF4A-E2BC-43E2-983F-26DEAEBDED00}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E61C21CA-0F4C-4AF2-A162-CABBFE4ECD11}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E61C21CA-0F4C-4AF2-A162-CABBFE4ECD11}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E61C21CA-0F4C-4AF2-A162-CABBFE4ECD11}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E61C21CA-0F4C-4AF2-A162-CABBFE4ECD11}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9ED5B573-B39B-4C93-8523-E4F08B67EB02}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9ED5B573-B39B-4C93-8523-E4F08B67EB02}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9ED5B573-B39B-4C93-8523-E4F08B67EB02}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9ED5B573-B39B-4C93-8523-E4F08B67EB02}.Release|Any CPU.Build.0 = Release|Any CPU
+		{04D55E8D-E364-44B8-B010-C07968D70F24}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{04D55E8D-E364-44B8-B010-C07968D70F24}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{04D55E8D-E364-44B8-B010-C07968D70F24}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{04D55E8D-E364-44B8-B010-C07968D70F24}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
